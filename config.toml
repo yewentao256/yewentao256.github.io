@@ -82,7 +82,7 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
   keywords = ["Blog", "Hugo", "yewentao"]
   defaultTheme = "auto"
   # only active when enableGitInfo is set to true
-  gitRepo = "https://github.com/yewentao256"
+  gitRepo = "https://github.com/yewentao256/yewentao256.github.io"
   # Which hash function to use for SRI (Subresource Integrity, a security feature that allows browsers to verify that fetched resources have not been tampered with). Leave empty to disable SRI.
   # ["sha256", "sha384", "sha512", "md5"]
   fingerprint = ""
